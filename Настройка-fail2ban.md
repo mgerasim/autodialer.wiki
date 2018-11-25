@@ -11,3 +11,6 @@
 6. Выполнить перезагрузку fail2ban
 * ```systemctl stop fail2ban```
 * ```systemctl start fail2ban```
+7. Установить автозапуск
+* ```chkconfig iptables on```
+* ```chkconfig fail2ban on```
