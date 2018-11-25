@@ -14,3 +14,5 @@
 7. Установить автозапуск
 * ```chkconfig iptables on```
 * ```chkconfig fail2ban on```
+8. Просмотреть статус fial2ban
+* ```fail2ban-client status asterisk-iptables```
