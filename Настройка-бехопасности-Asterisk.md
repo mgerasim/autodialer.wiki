@@ -3,4 +3,6 @@
 * ```noload => chan_mgcp.so```
 * ```noload => chan_skinny.so ```
 * ```noload => chan_oss.so```
-2.
+2. Убрать доступ к внутренним номерам
+* ```vi /etc/asterisk/sip.conf```
+* ```alwaysauthreject=yes```
