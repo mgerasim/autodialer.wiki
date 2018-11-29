@@ -11,3 +11,6 @@
 * ```tcpbindport=5172```
 * ```vi /etc/asterisk/iax.conf```
 * ```bindport=7324```
+4. Отключить гостевые вызовы
+* ```vi /etc/asterisk/sip.conf ```
+* ```allowguest=no ```
