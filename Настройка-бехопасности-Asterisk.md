@@ -14,3 +14,6 @@
 4. Отключить гостевые вызовы
 * ```vi /etc/asterisk/sip.conf ```
 * ```allowguest=no ```
+5. Отключить ответ о неверном пароле
+* ```vi /etc/asterisk/sip.conf ```
+* ```alwaysauthreject=yes ```
