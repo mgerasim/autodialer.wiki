@@ -4,15 +4,17 @@
 * ```messages => notice,warning,error,security```
 3. Перезапустить систему логирования
 * ```asterisk -x "logger reload"```
-4. Открыть конфигурационный файл
+4. Выполнить установку ```fail2ban```
+* ```yum install fail2ban```
+5. Открыть конфигурационный файл
 * ```vi /etc/fail2ban/filter.d/asterisk.conf```
-5. Добавить регулярное выражение от драйвера chan_pjsip
+6. Добавить регулярное выражение от драйвера chan_pjsip
 * ``` ^(%(__prefix_line)s|\[\]\s*)%(log_prefix)s Request from '.*' failed for '<HOST>(:[0-9]{1,5})?' (.*) - (No matching endpoint found)$ ```
-6. Выполнить перезагрузку fail2ban
+7. Выполнить перезагрузку fail2ban
 * ```systemctl stop fail2ban```
 * ```systemctl start fail2ban```
-7. Установить автозапуск
+8. Установить автозапуск
 * ```chkconfig iptables on```
 * ```chkconfig fail2ban on```
-8. Просмотреть статус fial2ban
+9. Просмотреть статус fial2ban
 * ```fail2ban-client status asterisk-iptables```
