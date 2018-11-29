@@ -8,5 +8,6 @@
 * ```alwaysauthreject=yes```
 3. Использвать нестандартные порты
 * ```vi /etc/asterisk/sip.conf```
-* ```bindport=7324```
+* ```tcpbindport=5172```
 * ```vi /etc/asterisk/iax.conf```
+* ```bindport=7324```
