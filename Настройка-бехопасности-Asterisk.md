@@ -6,3 +6,7 @@
 2. Убрать доступ к внутренним номерам
 * ```vi /etc/asterisk/sip.conf```
 * ```alwaysauthreject=yes```
+3. Использвать нестандартные порты
+* ```vi /etc/asterisk/sip.conf```
+* ```bindport=7324```
+* ```vi /etc/asterisk/iax.conf```
