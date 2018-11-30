@@ -36,3 +36,4 @@
 * ```chkconfig fail2ban on```
 12. Просмотреть статус fial2ban
 * ```fail2ban-client status asterisk```
+* ```fail2ban-client status asterisk-iptables```
