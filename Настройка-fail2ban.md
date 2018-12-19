@@ -1,5 +1,7 @@
 1. Установить `fail2ban`
 * ```yum install -y fail2ban```
+* ```service fail2ban start```
+* ```sudo systemctl enable fail2ban```
 2. Открыть конфигурационный файл логирования
 * ```vi /etc/asterisk/logger.conf```
 3. Добавить логирование событий безопасности
